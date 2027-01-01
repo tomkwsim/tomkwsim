@@ -6,10 +6,10 @@
 </p> 
 
 <p align="center">
-  <a href="https://orcid.org"><img src="https://img.shields.io/badge/ORCID-0009--0008--4062--7402-FF1CC0?style=plastic&logo=orcid&logoColor=EBF2FF&labelColor=5C0FFF" alt="ORCID" /></a>
-  <a href="https://threads.net"><img src="https://img.shields.io/badge/Threads-@hydesim-B131FA?style=plastic&logo=threads&logoColor=EBF2FF&labelColor=5114AB"alt="Threads" /></a>
-  <a href="https://canva.site"><img src="https://img.shields.io/badge/Website-Hyde_Decoded-7600FF?style=plastic&logo=googlechrome&logoColor=EBF2FF&labelColor=7A17D6" alt="Website" /></a>
-  <a href="mailto:hydedecoded@gmail.com"><img src="https://img.shields.io/badge/Email-hydedecoded@gmail.com-1C3AFF?style=plastic&logo=gmail&logoColor=EBF2FF&labelColor=AF41FF" alt="Email" /></a>
+  <a href="https://orcid.org"><img src="https://img.shields.io/badge/ORCID-0009--0008--4062--7402-FF1CC0?style=plastic&logo=orcid&logoColor=F7F8FF&labelColor=5C0FFF" alt="ORCID" /></a>
+  <a href="https://threads.net"><img src="https://img.shields.io/badge/Threads-@hydesim-B131FA?style=plastic&logo=threads&logoColor=F7F8FF&labelColor=5114AB"alt="Threads" /></a>
+  <a href="https://canva.site"><img src="https://img.shields.io/badge/Website-Hyde_Decoded-7600FF?style=plastic&logo=googlechrome&logoColor=F7F8FF&labelColor=BB17FF" alt="Website" /></a>
+  <a href="mailto:hydedecoded@gmail.com"><img src="https://img.shields.io/badge/Email-hydedecoded@gmail.com-1C3AFF?style=plastic&logo=gmail&logoColor=F7F8FF&labelColor=AF41FF" alt="Email" /></a>
 </p>
 
 
