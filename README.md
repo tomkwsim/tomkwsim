@@ -2,7 +2,7 @@
 
 <p>
   <img src="https://raw.githubusercontent.com/tomkwsim/vpn-icons/137fb1e82728cf3847533f161340a4867280f09b/HydeDecoded.png?raw=true" alt="Hyde Decoded Logo" width="26" align="absmiddle" />
-  &nbsp;<b><font size="5">Hyde Decoded | AI 解碼</font></b>
+  &nbsp;<b><font size="5">Нүԁє 𝖣єсоԁєԁ | AI 解碼</font></b>
 </p> 
 
 <p align="center">
